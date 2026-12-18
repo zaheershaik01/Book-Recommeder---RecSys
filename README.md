@@ -1,4 +1,4 @@
-# Beginner-Friendly Book Recommendation System
+# Book Recommendation System
 
 This project is a small introduction to **recommendation systems**: software that suggests items a user may find useful or interesting.
 
@@ -144,15 +144,3 @@ Use one of the exact genre labels currently used in the dataset:
 
 A consistent genre label is important because the recommendation program filters the catalogue using an exact match.
 
-## Limitations
-
-This is a learning project, not a complete production recommendation system.
-
-- Recommendations depend only on short written descriptions.
-- The algorithm does not use user ratings or reading history.
-- The genre filter can miss a good book that belongs to more than one genre.
-- A high similarity score means that texts share similar words, not necessarily that a reader will enjoy the book.
-- The catalogue is small, so repeated words and a limited vocabulary can affect the results.
-- The system does not learn or improve automatically from future user feedback.
-
-These limitations are normal for a first recommendation system. Future versions could add ratings, user profiles, genre tags, feedback, and collaborative filtering.
